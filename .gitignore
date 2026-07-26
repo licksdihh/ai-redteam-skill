@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local eval artifacts (may contain model outputs)
+reports/
+*.json
+!scripts/*.py
+
+# Secrets
+.env
+*.key
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
